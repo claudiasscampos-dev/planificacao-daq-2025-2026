@@ -1,0 +1,3 @@
+# Forçar ficheiros de e-mail a serem tratados como binários
+*.msg -text
+*.eml -text
