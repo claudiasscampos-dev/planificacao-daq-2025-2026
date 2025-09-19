@@ -1,0 +1,28 @@
+ Volume in drive C is Windows
+ Volume Serial Number is 88A1-D924
+
+ Directory of C:\Users\claudiacampos\Downloads\Planifica‡Æo DAQ 2025-2026 (1)\Planifica‡Æo DAQ 2025-2026\templates
+
+12/09/2025  14:52    <DIR>          .
+12/09/2025  12:06    <DIR>          ..
+12/09/2025  12:06           851ÿ456 Atualiza‡Æo de Indicadores Mensais na Plataforma AGIR.msg
+12/09/2025  12:06           851ÿ456 Atualiza‡Æo de Indicadores semestrais na Plataforma AGIR.msg
+12/09/2025  12:06           851ÿ456 Atualiza‡Æo de Indicadores Trimestrais na Plataforma AGIR.msg
+12/09/2025  12:06           855ÿ040 Lan‡amento da GestÆo Estrat‚gica (GE) 2026.msg
+12/09/2025  12:06           851ÿ968 Lan‡amento e Atualiza‡Æo dos Planos de Comunica‡Æo.msg
+12/09/2025  14:53                 0 lista.txt
+12/09/2025  12:06           384ÿ404 Novo refor‡o do pedido de preenchimento de indicadores.eml
+12/09/2025  12:06           310ÿ784 Novo refor‡o do pedido de preenchimento de indicadores1.msg
+12/09/2025  12:06           386ÿ344 Pedido de contribui‡Æo para o relat¢rio de avalia‡Æo global.eml
+12/09/2025  12:06           300ÿ032 Pedido de contribui‡Æo para o relat¢rio de avalia‡Æo global.msg
+12/09/2025  12:06           854ÿ016 Planos de indicadores de 2026.msg
+12/09/2025  12:06           384ÿ404 Refor‡o do pedido de preenchimento de indicadores.eml
+12/09/2025  12:06           310ÿ784 Refor‡o do pedido de preenchimento de indicadores1.msg
+12/09/2025  12:06           854ÿ528 Refor‡o_ Lan‡amento da GestÆo Estrat‚gica (GE).msg
+12/09/2025  12:06           851ÿ456 Refor‡o_ Lan‡amento de Planos e Medi‡äes de Indicadores na Plataforma AGIR.msg
+12/09/2025  12:06           575ÿ423 ReuniÆo de prepara‡Æo da GE 2026.eml
+12/09/2025  12:06           444ÿ928 ReuniÆo de prepara‡Æo da GE 2026.msg
+12/09/2025  12:06           373ÿ760 REVISÇO DA GESTÇO AO SGI - 2025 (Avalia‡Æo Global Anual).msg
+12/09/2025  12:06               174 teste1.eml
+              19 File(s)     10ÿ292ÿ413 bytes
+               2 Dir(s)  388ÿ549ÿ054ÿ464 bytes free
